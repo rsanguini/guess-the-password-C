@@ -186,9 +186,9 @@ O fluxo utiliza estruturas de repetição aninhadas para controlar o menu inicia
 A estrutura básica do repositório pode ser organizada da seguinte maneira:
 
 ```text
-jogo-adivinhacao-senha/
-├── main.c
-├── jogo.exe
+guess-the-password-C/
+├── src/
+│   └── main.c
 ├── .gitignore
 ├── README.md
 └── LICENSE
@@ -196,8 +196,7 @@ jogo-adivinhacao-senha/
 
 | Arquivo | Descrição |
 |---|---|
-| `main.c` | Contém a implementação da lógica do jogo. |
-| `jogo.exe` | Roda o jogo no terminal. |
+| `src/main.c` | Contém a implementação da lógica do jogo. |
 | `.gitignore` | Indica ao Git para quais arquivos, pastas ou extensões de um projeto não devem ser rastreados. |
 | `README.md` | Documentação do projeto, regras e instruções de execução. |
 | `LICENSE` | Define os termos de utilização e distribuição do código, caso a licença MIT seja incluída. |
@@ -344,16 +343,14 @@ Antes de executar o projeto, verifique se você possui:
 No terminal, execute:
 
 ```bash
-git clone URL_DO_SEU_REPOSITORIO
+git clone https://github.com/rsanguini/guess-the-password-C.git
 ```
 
 Entre na pasta criada:
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd guess-the-password-C
 ```
-
-Substitua `URL_DO_SEU_REPOSITORIO` e `NOME_DO_REPOSITORIO` pelos dados reais do seu repositório.
 
 ### 2. Abrir no Visual Studio Code
 
@@ -370,10 +367,8 @@ Abra o arquivo principal do projeto, por exemplo, `main.c`.
 No terminal integrado do VS Code, execute:
 
 ```bash
-gcc main.c -o jogo.exe
+gcc src/main.c -o jogo.exe
 ```
-
-Se o arquivo-fonte tiver outro nome, substitua `main.c` pelo nome correto.
 
 ### 4. Executar o jogo
 
