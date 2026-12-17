@@ -28,7 +28,11 @@ int main()
     printf("------------------------------------------------------------------------------------------------------------------------");
     printf("\n\n\t -Voce deseja jogar???");
     printf("\n\n\t\t -->Digite (1) para comecar e (2) para sair: ");
-    scanf("%d",&c);
+    if(scanf("%d",&c)!=1)
+    {
+        c=0;
+        while(getchar()!='\n'); // descarta a entrada invalida
+    }
     if(c==2)
     {
         system("cls");
@@ -102,7 +106,7 @@ int main()
             }
         if(x4==n4 || fix4 != -1)
             {
-            fix4 = x4;
+            fix4 = n4;
             printf("%d \t",fix4);
             }
         else
