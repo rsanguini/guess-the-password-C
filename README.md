@@ -15,18 +15,18 @@ Mais do que um jogo, este projeto é um exercício prático de lógica de progra
 
 ##  Sumário
 
-- [Sobre o Projeto](#-sobre-o-projeto)
-- [Objetivos e Conceitos Aplicados](#-objetivos-e-conceitos-aplicados)
-- [Regras do Jogo](#-regras-do-jogo)
-- [Sistema de Dicas](#-sistema-de-dicas)
-- [Arquitetura e Fluxo de Execução](#-arquitetura-e-fluxo-de-execução)
-- [Estrutura do Projeto](#-estrutura-do-projeto)
-- [Tecnologias e Bibliotecas](#-tecnologias-e-bibliotecas)
-- [Principais Estruturas de Código](#-principais-estruturas-de-código)
+- [Sobre o Projeto](#sobre-o-projeto)
+- [Objetivos e Conceitos Aplicados](#objetivos-e-conceitos-aplicados)
+- [Regras do Jogo](#regras-do-jogo)
+- [Sistema de Dicas](#sistema-de-dicas)
+- [Arquitetura e Fluxo de Execução](#arquitetura-e-fluxo-de-execução)
+- [Estrutura do Projeto](#estrutura-do-projeto)
+- [Tecnologias e Bibliotecas](#tecnologias-e-bibliotecas)
+- [Principais Estruturas de Código](#principais-estruturas-de-código)
 - [Como Executar o Projeto](#-como-executar-o-projeto)
-- [Possíveis Melhorias](#-possíveis-melhorias)
-- [Licença](#-licença)
-- [Autor](#-autor)
+- [Possíveis Melhorias](#possíveis-melhorias)
+- [Licença](#licença)
+- [Autor](#autor)
 
 ---
 
@@ -199,9 +199,7 @@ guess-the-password-C/
 | `src/main.c` | Contém a implementação da lógica do jogo. |
 | `.gitignore` | Indica ao Git para quais arquivos, pastas ou extensões de um projeto não devem ser rastreados. |
 | `README.md` | Documentação do projeto, regras e instruções de execução. |
-| `LICENSE` | Define os termos de utilização e distribuição do código, caso a licença MIT seja incluída. |
-
-Os nomes são sugestões de organização. Ajuste-os caso os arquivos do seu repositório tenham nomes diferentes.
+| `LICENSE` | Define os termos de utilização e distribuição do código. |
 
 ---
 
@@ -360,7 +358,7 @@ Se o comando `code` estiver disponível, execute:
 code .
 ```
 
-Abra o arquivo principal do projeto, por exemplo, `main.c`.
+Abra o arquivo principal do projeto, `src/main.c`.
 
 ### 3. Compilar o programa
 
@@ -426,17 +424,15 @@ Essas melhorias podem tornar o programa mais robusto, modular e fácil de manter
 
 ##  Licença
 
-Este projeto pode ser distribuído sob a licença MIT.
+Este projeto é distribuído sob a licença MIT. Veja o arquivo [LICENSE](LICENSE).
 
 A licença permite utilizar, modificar e redistribuir o código, inclusive em projetos comerciais, desde que os avisos de direitos autorais e a licença sejam preservados.
 
-Para que essa indicação seja válida no repositório, inclua um arquivo `LICENSE` contendo o texto oficial da licença MIT e as informações corretas do titular dos direitos autorais.
-
 ---
 
-##  Author
+##  Autor
 
-**Rafael Sanguini Colagrossi** — Software Engineering Student
+**Rafael Sanguini Colagrossi** — Estudante de Engenharia de Software
 
 Desenvolvido como projeto prático de estudo da linguagem C, com foco em lógica de programação, manipulação de números inteiros e construção de aplicações interativas em terminal.
 
